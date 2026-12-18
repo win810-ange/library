@@ -1,0 +1,20 @@
+[project]
+name = "library"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "win810-ange", email = "angesakaw@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1.4",
+    "django-cleanup>=9.0.0",
+]
+
+[project.scripts]
+library = "library:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
